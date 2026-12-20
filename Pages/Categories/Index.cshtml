@@ -1,0 +1,26 @@
+@page
+@model IndexModel
+@{ ViewData["Title"] = "Categorii"; }
+<div class="bar"><h1>Categorii</h1><a class="button" asp-page="Create">Adaugă categorie</a></div>
+<div class="scroll">
+<table>
+<thead><tr>
+    <th>@Html.DisplayNameFor(m => m.Items[0].CategoryName)</th>
+    <th>Acțiuni</th>
+</tr></thead>
+<tbody>
+@foreach (var item in Model.Items)
+{
+    <tr>
+        <td>@item.CategoryName</td>
+        <td>
+            <a asp-page="Details" asp-route-id="@item.ID">Detalii</a>
+            <a asp-page="Edit" asp-route-id="@item.ID">Editează</a>
+            <a class="danger" asp-page="Delete" asp-route-id="@item.ID">Șterge</a>
+        </td>
+    </tr>
+}
+</tbody>
+</table>
+@if (Model.Items.Count == 0) { <p>Nu există rezultate.</p> }
+</div>

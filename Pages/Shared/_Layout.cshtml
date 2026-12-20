@@ -1,18 +1,19 @@
-<!doctype html>
-<html lang="ro">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@ViewData["Title"] · Biblioteca</title>
-    <link rel="stylesheet" href="~/site.css" asp-append-version="true">
-</head>
-<body>
-<header><nav>
-    <a class="brand" asp-page="/Books/Index">Biblioteca</a>
-    <a asp-page="/Books/Index">Cărți</a>
-    <a asp-page="/Authors/Index">Autori</a>
-    <a asp-page="/Publishers/Index">Edituri</a>
-</nav></header>
-<main>@RenderBody()</main>
-</body>
+<!doctype html>
+<html lang="ro">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@ViewData["Title"] · Biblioteca</title>
+    <link rel="stylesheet" href="~/site.css" asp-append-version="true">
+</head>
+<body>
+<header><nav>
+    <a class="brand" asp-page="/Books/Index">Biblioteca</a>
+    <a asp-page="/Books/Index">Cărți</a>
+    <a asp-page="/Authors/Index">Autori</a>
+    <a asp-page="/Publishers/Index">Edituri</a>
+    <a asp-page="/Categories/Index">Categorii</a>
+</nav></header>
+<main>@RenderBody()</main>
+</body>
 </html>
